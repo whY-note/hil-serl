@@ -1,0 +1,35 @@
+# MRUI + HIL-SERL, Python 3.10. Install JAX CPU/CUDA extra in the command.
+numpy==1.26.4
+scipy==1.15.3
+jax==0.4.38
+jaxlib==0.4.38
+flax==0.10.4
+optax==0.2.5
+chex==0.1.90
+distrax==0.1.5
+orbax-checkpoint==0.6.4
+tensorstore==0.1.76
+tensorflow==2.19.0
+tensorflow-probability==0.25.0
+tf-keras==2.19.0
+keras==3.11.1
+protobuf==4.25.9
+gymnasium==0.29.1
+gym==0.26.2
+opencv-python==4.11.0.86
+wandb==0.16.6
+ml-collections==1.1.0
+einops==0.7.0
+natsort==8.4.0
+pyzmq==27.0.0
+msgpack==1.1.1
+PyYAML==6.0.3
+loguru==0.7.3
+lz4==4.4.4
+tqdm>=4.60
+absl-py>=1.0
+requests>=2.21,<3
+typing-extensions>=4.2
+setuptools<81
+pytest>=8,<9
+agentlace @ git+https://github.com/youliangtan/agentlace.git@cf2c337c5e3694cdbfc14831b239bd657bc4894d

@@ -5,3 +5,6 @@ __pycache__
 *.so
 *.pyc
 wandb/
+
+# python
+__pycache__/

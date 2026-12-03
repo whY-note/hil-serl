@@ -214,7 +214,12 @@ class ResNetEncoder(nn.Module):
         train: bool = True,
         cond_var=None,
         stop_gradient=False,
+        encode: bool = True,
     ):
+        # Match the encoder protocol used by EncodingWrapper. Raw ResNet
+        # observations need the full CNN; already encoded embeddings do not.
+        if not encode:
+            return observations
         # put inputs in [-1, 1]
         # x = observations.astype(jnp.float32) / 127.5 - 1.0
         if observations.shape[-3:-1] != self.image_size:

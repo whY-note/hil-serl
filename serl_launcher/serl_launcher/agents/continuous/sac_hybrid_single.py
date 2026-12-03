@@ -573,6 +573,7 @@ class SACAgentHybridSingleArm(flax.struct.PyTreeNode):
 
             encoders = {
                 image_key: resnetv1_configs["resnetv1-10"](
+                    pre_pooling=False,
                     pooling_method="spatial_learned_embeddings",
                     num_spatial_blocks=8,
                     bottleneck_dim=256,
